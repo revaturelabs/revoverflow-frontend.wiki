@@ -1,4 +1,4 @@
-### 1. Follow the revoverflow-backend [Getting Started Wiki](https://github.com/revaturelabs/revoverflow-backend/wiki/Getting-Started) please click the following link and do so. 
+### 1. Follow the revoverflow-backend [Getting Started Wiki](https://github.com/revaturelabs/revoverflow-backend/wiki/Getting-Started) before proceeding. 
 
 [https://github.com/revaturelabs/revoverflow-backend/wiki#index](https://github.com/revaturelabs/revoverflow-backend/wiki#index)
 
