@@ -10,11 +10,11 @@ Draft.js is an open source project from Facebook, leverage this [link](https://d
 
 ## Persisting Data
 
-Persisting data was one of the main areas for this component where research was necessary. Among all of the editor options out there, one of the reasons we chose to work with Draft.js is because they provide utility functions to aid in this process. These utility functions will convert the content of the editor to and from a raw JS object for storage in your database. We chose to then stringify the JSON and store the string. But for more information on the utility functions used, visit this [link](https://draftjs.org/docs/api-reference-data-conversion/).
+Persisting data was one of the main areas for this component where research was necessary. Among all of the editor options out there, one of the reasons we chose to work with Draft.js is because they provide utility functions to aid in this process. These utility functions will convert the content of the editor to and from a raw JS object for storage in your database. We chose to then stringify the JSON and store the string. But for more information on the utility functions used, visit this link for [Data Conversion](https://draftjs.org/docs/api-reference-data-conversion/).
 
 ## Adding styles
 
-Adding styles to this editor was a fairly simple process. There is some help provided on the official draftjs website, but our work was done with some help from additional resources to achieve proper functionality. Parts one and two of [this guide](https://dev.to/rose/rich-text-editing-on-the-web-getting-started-with-draft-js-2f68) were pretty useful to us for getting started with this. Below I'll add a couple of code snippets from our project and their function.
+Adding styles to this editor was a fairly simple process. There is some help provided on the official draftjs website, but our work was done with some help from additional resources to achieve proper functionality. Parts one and two of this guide for [Getting started with Draft.js](https://dev.to/rose/rich-text-editing-on-the-web-getting-started-with-draft-js-2f68) were pretty useful to us for getting started with this. Below I'll add a couple of code snippets from our project and their function.
 
 This is an example of a function used to add **bold** styling to text. We created a function similar to this for the styles we wanted to include, and then we later mapped each style to a designated button.
 ```
