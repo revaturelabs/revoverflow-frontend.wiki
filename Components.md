@@ -1,0 +1,1 @@
+List of components, brief summary of each including purpose and function, and any important details to mention of each
