@@ -31,8 +31,7 @@ The Breadcrumb Bar Component sits below the navbar on all current pages and disp
 ### 1. Feed Container Component: 
 ### 2. Feed Box Component : 
 
-
-## Forum Components - 
+# Forum Components - 
 ### 1. Forum Container Component 
 ### 2. Forum Question Component 
 ### 3. Forum Answer Component 
