@@ -26,41 +26,41 @@ const onBoldClick = (event: any) => {
 
 Both of these functions below are slightly different ways to do the same thing: conditionally style a button based on if its styling was currently selected. So for example, changing the color of the **bold** button each time it is clicked to indicate **bold** styling being on or off.
 ```
-    const buttonVariant = (name: string) => {
-        const currentInLineStyle = editorState.getCurrentInlineStyle();
-        if (currentInLineStyle.has(name)) {
-            return true;
-        } else {
-            return false;
-        }
+const buttonVariant = (name: string) => {
+    const currentInLineStyle = editorState.getCurrentInlineStyle();
+    if (currentInLineStyle.has(name)) {
+        return true;
+    } else {
+        return false;
     }
-    const blockbuttonVariant = (name: string) => {
-        const currentInLineStyle = RichUtils.getCurrentBlockType(editorState);
-        if (currentInLineStyle === name) {
-            return true;
-        } else {
-            return false;
-        }
+}
+const blockbuttonVariant = (name: string) => {
+    const currentInLineStyle = RichUtils.getCurrentBlockType(editorState);
+    if (currentInLineStyle === name) {
+        return true;
+    } else {
+        return false;
     }
+}
 ```
 Below is the portion of code where we made an array of properties that we would map to buttons to be placed above the text editor. This example is of the inline styles that we used.
 ```
-     const buttons = [
-        { function: onBoldClick, name: <FormatBoldIcon />, style: 'BOLD' },
-        { function: onItalicClick, name: <FormatItalicIcon />, style: 'ITALIC' },
-        { function: onUnderlineClick, name: <FormatUnderlinedIcon />, style: 'UNDERLINE' },
-        { function: onStrikethroughClick, name: <StrikethroughSIcon />, style: 'STRIKETHROUGH' },
-        { function: onCodeClick, name: <CodeIcon />, style: 'CODE' }]
+const buttons = [
+    { function: onBoldClick, name: <FormatBoldIcon />, style: 'BOLD' },
+    { function: onItalicClick, name: <FormatItalicIcon />, style: 'ITALIC' },
+    { function: onUnderlineClick, name: <FormatUnderlinedIcon />, style: 'UNDERLINE' },
+    { function: onStrikethroughClick, name: <StrikethroughSIcon />, style: 'STRIKETHROUGH' },
+    { function: onCodeClick, name: <CodeIcon />, style: 'CODE' }]
 ```
 Finally, below you'll see the code used to map the above properties to buttons for inline styles. We conditionally rendered one of two span elements containing each button based on if a button was selected or not, note the "variant" attribute.
 ```
- {buttons.map(b =>
-     buttonVariant(b.style) ?
-         <span key={b.style} className={classes.buttonInternal}>
-             <Button key={b.style} onMouseDown={b.function} variant='contained' color='primary' size='small' >{b.name}</Button>
-         </span>
-         :
-         <span key={b.style} className={classes.buttonInternal}>
-             <Button key={b.style} onMouseDown={b.function} size='small' color='secondary' variant='contained' >{b.name} </Button>
-         </span>)}
+{buttons.map(b =>
+    buttonVariant(b.style) ?
+        <span key={b.style} className={classes.buttonInternal}>
+            <Button key={b.style} onMouseDown={b.function} variant='contained' color='primary' size='small' >{b.name}</Button>
+        </span>
+        :
+        <span key={b.style} className={classes.buttonInternal}>
+            <Button key={b.style} onMouseDown={b.function} size='small' color='secondary' variant='contained' >{b.name} </Button>
+        </span>)}
 ```
