@@ -17,10 +17,12 @@ Persisting data was one of the main areas for this component where research was 
 Adding styles to this editor was a fairly simple process. There is some help provided on the official draftjs website, but our work was done with some help from additional resources to achieve proper functionality. Parts one and two of [this guide](https://dev.to/rose/rich-text-editing-on-the-web-getting-started-with-draft-js-2f68) were pretty useful to us for getting started with this. Below I'll add a couple of code snippets from our project and their function.
 
 This is an example of a function used to add **bold** styling to text. We created a function similar to this for the styles we wanted to include, and then we later mapped each style to a designated button.
-`const onBoldClick = (event: any) => {
+```
+const onBoldClick = (event: any) => {
         event.preventDefault();
         onChange(RichUtils.toggleInlineStyle(editorState, 'BOLD'));
-    }`
+    }
+```
 
 Both of these functions below are slightly different ways to do the same thing: conditionally style a button based on if its styling was currently selected. So for example, changing the color of the **bold** button each time it is clicked to indicate **bold** styling being on or off.
    `const buttonVariant = (name: string) => {
