@@ -8,6 +8,6 @@
 
 2. Clone the revoverflow-frontend master branch to your local machine. 
 
-3. Navigate to the revoverflow-frontend location on your local machine through a Command Line Interface and run "npm install". 
+3. Navigate to the revoverflow-frontend location on your local machine through a CLI and run "npm install". 
 
 4. Upon Successful installation navigate to http://localhost:3000/ and login with Revature Swag Shop Credentials 
