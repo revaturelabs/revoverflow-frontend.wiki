@@ -10,7 +10,7 @@
 ![Revoverflow Forum](https://github.com/revaturelabs/revoverflow-frontend/blob/master/src/logo/rev-overflow-forum-wireframe.PNG)
 
 ### Wireframe Overview 1 -
-![Wireframe Overview 1](https://github.com/revaturelabs/revoverflow-frontend/blob/keith-feedandForum/src/logo/rev-overflow-wireframe-1.png)
+![Wireframe Overview 1](https://github.com/revaturelabs/revoverflow-frontend/blob/keith-feedandForum/src/logo/revoverflow-wireframe-1.png)
 
 ### Wireframe Overview 2 -
-![Wireframe Overview 2 ](https://github.com/revaturelabs/revoverflow-frontend/blob/keith-feedandForum/src/logo/rev-overflow-wireframe-2.png)
+![Wireframe Overview 2 ](https://github.com/revaturelabs/revoverflow-frontend/blob/keith-feedandForum/src/logo/revoverflow-wireframe-2.png)
